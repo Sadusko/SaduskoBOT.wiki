@@ -4,8 +4,10 @@ How? With experienced users adding answers to questions.
 
 ***
 
-## How does SaduskoBOT do that?
-SaduskoBOT saves the asked questions that couldn't be answered, he tracks down how much times that questions goes through and makes a list of a top 10 most asked questions (unanswered).
+You are free to edit the pages in a way that the moderators and above will approve!
+But please insert **valid** information!
+
+Issues can be created as an actual issue or a request for (an) enhancement/adding features!
 
 
 
