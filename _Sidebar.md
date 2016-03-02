@@ -1,5 +1,5 @@
 ## Menu
 
 ###
-* [Home](https://github.com/Sadusko/SaduskoBOT/wiki)
+* [Home](https://github.com/Sadusko/SaduskoBOT/wiki))
 *
