@@ -11,6 +11,11 @@ But please insert **valid** information!
 Issues can be created as an actual issue or a request for (an) enhancement/adding features!
 If you have any question that you would like to be private, please e-mail me at fragileservers@gmail.com
 
+***
+
+## Current version
+1.2.5.0
+
 
 
 
