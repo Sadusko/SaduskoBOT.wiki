@@ -1,6 +1,8 @@
 # Steam platform
 SaduskoBOT logs himself in to the Valve servers and when the servers start it will actually start responding by detecting the words of a sentence in the chat to see if he finds an answer to that specific word / sentence.
 
+***
+
 ## Connecting...
 You can "connect" to SaduskoBOT by [adding him on Steam](http://steamcommunity.com/id/BOT-SADUSKO) as a friend and start with a simple "Hello!".
 
